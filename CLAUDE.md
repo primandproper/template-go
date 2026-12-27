@@ -5,7 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Project Overview
 
 `github.com/primandproper/template-go` — a batteries-included Go application template built on
-[`github.com/primandproper/primitives-go/v2`](https://github.com/primandproper/primitives-go). Go 1.27.
+[`github.com/primandproper/primitives-go/v3`](https://github.com/primandproper/primitives-go). Go 1.27.
 
 The application is a **Cobra CLI** that acts as the single entrypoint. Out of the box it bootstraps
 the primitives-go observability suite (logging/tracing/metrics/profiling) with graceful shutdown and
@@ -38,7 +38,7 @@ so a v11-era import path is always a stale one rather than a second place to loo
   they stay reviewable, and loadable at runtime via `--config`.
 - `internal/cli/` — cobra root command, observability bootstrap + shutdown, subcommands.
 - `internal/config/` — assembles `observability.Config` and builds the pillars. Two loaders use
-  `primitives-go/v2/config`: `Load` overlays `TEMPLATE_GO_`-prefixed environment variables on the
+  `primitives-go/v3/config`: `Load` overlays `TEMPLATE_GO_`-prefixed environment variables on the
   flag/default-seeded config, and `LoadFromFile` decodes a complete JSON config file and then
   overlays the same environment variables. Rendering goes the other way and is primitives-go's
   `config.RenderJSONFiles` (see `make configs`).

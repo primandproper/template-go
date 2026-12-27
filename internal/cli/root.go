@@ -14,8 +14,8 @@ import (
 
 	"github.com/primandproper/template-go/internal/config"
 
-	"github.com/primandproper/primitives-go/v2/observability"
-	"github.com/primandproper/primitives-go/v2/observability/logging"
+	"github.com/primandproper/primitives-go/v3/observability"
+	"github.com/primandproper/primitives-go/v3/observability/logging"
 
 	"github.com/spf13/cobra"
 )
