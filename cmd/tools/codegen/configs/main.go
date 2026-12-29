@@ -18,7 +18,7 @@ import (
 
 	"github.com/primandproper/template-go/internal/config"
 
-	primitivesconfig "github.com/primandproper/primitives-go/v2/config"
+	primitivesconfig "github.com/primandproper/primitives-go/v3/config"
 )
 
 func main() {

@@ -22,7 +22,7 @@ import (
 
 	"github.com/primandproper/template-go/internal/config"
 
-	"github.com/primandproper/primitives-go/v2/config/envvars"
+	"github.com/primandproper/primitives-go/v3/config/envvars"
 )
 
 func main() {
