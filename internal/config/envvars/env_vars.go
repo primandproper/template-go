@@ -59,6 +59,10 @@ const (
 	// `Config.Observability.Metrics.ServiceName`.
 	ObservabilityMetricsServiceNameEnvVarKey = "TEMPLATE_GO_OBSERVABILITY_METRICS_SERVICE_NAME"
 
+	// ObservabilityProfilingPprofAddressEnvVarKey is the environment variable name to set to
+	// override `Config.Observability.Profiling.Pprof.Address`.
+	ObservabilityProfilingPprofAddressEnvVarKey = "TEMPLATE_GO_OBSERVABILITY_PROFILING_PPROF_ADDRESS"
+
 	// ObservabilityProfilingPprofEnableBlockProfileEnvVarKey is the environment variable name to
 	// set to override `Config.Observability.Profiling.Pprof.EnableBlockProfile`.
 	ObservabilityProfilingPprofEnableBlockProfileEnvVarKey = "TEMPLATE_GO_OBSERVABILITY_PROFILING_PPROF_ENABLE_BLOCK_PROFILE"
@@ -91,9 +95,9 @@ const (
 	// to set to override `Config.Observability.Profiling.Pyroscope.EnableMutexProfile`.
 	ObservabilityProfilingPyroscopeEnableMutexProfileEnvVarKey = "TEMPLATE_GO_OBSERVABILITY_PROFILING_PYROSCOPE_ENABLE_MUTEX_PROFILE"
 
-	// ObservabilityProfilingPyroscopeInsecureEnvVarKey is the environment variable name to set to
-	// override `Config.Observability.Profiling.Pyroscope.Insecure`.
-	ObservabilityProfilingPyroscopeInsecureEnvVarKey = "TEMPLATE_GO_OBSERVABILITY_PROFILING_PYROSCOPE_INSECURE"
+	// ObservabilityProfilingPyroscopeInsecureSkipVerifyEnvVarKey is the environment variable name
+	// to set to override `Config.Observability.Profiling.Pyroscope.InsecureSkipVerify`.
+	ObservabilityProfilingPyroscopeInsecureSkipVerifyEnvVarKey = "TEMPLATE_GO_OBSERVABILITY_PROFILING_PYROSCOPE_INSECURE_SKIP_VERIFY"
 
 	// ObservabilityProfilingPyroscopeServerAddressEnvVarKey is the environment variable name to
 	// set to override `Config.Observability.Profiling.Pyroscope.ServerAddress`.
